@@ -1,0 +1,50 @@
+# Dependencies
+node_modules/
+backend/requirements.txt.log
+
+# Environments & Secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Audio & Database files (prevent accidental copyright/data commits)
+*.mp3
+*.wav
+*.flac
+*.ogg
+*.m4a
+*.db
+*.sqlite
+*.sqlite3
+
+# Python caches
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.venv/
+venv/
+ENV/
+
+# Production build output
+backend/static/
+dist/
+
+# ChromaDB data directory
+data/
+
+# Local planning & draft documentation
+ECHOES_OF_THE_UNIVERSE.md
+FinalREADME.md
+
+# IDE files
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
